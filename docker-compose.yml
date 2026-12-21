@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: mentordesk
+      POSTGRES_USER: mentordesk
+      POSTGRES_PASSWORD: mentordesk_dev
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - mentordesk_db:/var/lib/postgresql/data
+volumes:
+  mentordesk_db:

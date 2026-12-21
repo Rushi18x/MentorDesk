@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/mentordesk}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+app:
+  demo-seed: ${DEMO_SEED:false}
